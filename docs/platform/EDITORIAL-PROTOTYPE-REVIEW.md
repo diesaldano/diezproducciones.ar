@@ -50,7 +50,7 @@ Las publicaciones externas se usan como referencias y se enlazan con atribución
 
 ## Límites intencionales del prototipo
 
-- Las fotografías usan temporalmente rutas de la galería actual. No se presume que correspondan a los eventos indicados ni que sus derechos estén autorizados.
+- Las fotografías se representan con placeholders grises neutros. No se muestran imágenes temporales ni se presume correspondencia o autorización; se reemplazarán con material original aportado por DIEZ.
 - Los créditos, grilla completa, horarios y datos de producción requieren revisión interna.
 - No se cargan entrevistas, testimonios, agenda futura, cifras ni declaraciones ficticias.
 - Los enlaces comerciales apuntan al correo institucional existente con asuntos diferenciados. No se crea un CRM ni se guardan datos.
@@ -61,7 +61,7 @@ Las publicaciones externas se usan como referencias y se enlazan con atribución
 
 1. Validar continuidad de tipografía, contraste, paleta y tono con la landing institucional.
 2. Revisar navegación en móvil, tablet y desktop.
-3. Revisar recorte y pertinencia de cada fotografía; reemplazar por material original autorizado.
+3. Reemplazar los placeholders por fotografías originales autorizadas y revisar recortes y pertinencia.
 4. Confirmar nombres, fechas, sedes, grilla completa, horarios y créditos.
 5. Aprobar los dos recorridos de conversión y los destinatarios reales de contacto.
 6. Validar accesibilidad, foco de teclado, enlaces, metadatos, sitemap y rendimiento.
@@ -71,7 +71,7 @@ Las publicaciones externas se usan como referencias y se enlazan con atribución
 ## Criterios de aceptación antes de publicar
 
 - Diseño validado por Founder.
-- Fotografías, créditos y permisos confirmados.
+- Fotografías originales, créditos y permisos confirmados.
 - Contenido original investigado y revisado.
 - Agenda con fuente oficial y fecha de verificación.
 - Contactos y CTAs confirmados.
