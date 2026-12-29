@@ -104,7 +104,7 @@ export default function EditorialPage() {
               Explorar la edición <span aria-hidden="true" className="ml-5">↘</span>
             </a>
           </div>
-          <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424] sm:aspect-[5/4] lg:aspect-[4/5]">
+          <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424] sm:aspect-[5/4] lg:aspect-[4/5]" data-parallax-frame>
             <Image
               src="/images/editorial/autos-robados/banda-en-vivo-01.jpeg"
               alt="Autos Robados en vivo, fotografía del archivo de DIEZ."
