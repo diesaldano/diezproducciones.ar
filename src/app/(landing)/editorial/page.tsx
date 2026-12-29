@@ -164,7 +164,8 @@ export default function EditorialPage() {
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     quality={75}
-                    className="object-cover transition duration-700 group-hover:scale-105"\n                    data-editorial-photo
+                    className="object-cover transition duration-700 group-hover:scale-105"
+                    data-editorial-photo
                   />
                 ) : (
                   <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
