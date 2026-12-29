@@ -39,19 +39,7 @@ export function BrandHeader({
                     className="w-24 h-24 md:w-32 md:h-32 object-contain flex-shrink-0"
                   />
                   
-                  {/* Divisor */}
-                  <div className={`hidden md:block h-16 w-px ${
-                    theme === 'light' ? 'bg-slate-300' : 'bg-gray-800'
-                  }`} />
-                  
-                  {/* Salamanca Logo */}
-                  <Image
-                    src="/salamancab.png"
-                    alt="Salamanca"
-                    width={80}
-                    height={80}
-                    className="w-16 h-16 md:w-20 md:h-20 object-contain flex-shrink-0"
-                  />
+
                 </div>
               </div>
             )}
