@@ -87,7 +87,7 @@ export default function EditorialPage() {
       </header>
 
       <section id="portada" className="scroll-mt-24 mx-auto max-w-7xl px-5 pb-16 pt-12 sm:px-8 sm:pb-24 sm:pt-20">
-        <div className="mb-8 flex items-center gap-3 font-montserrat text-[10px] uppercase tracking-[0.28em] text-amber-300">
+        <div className="mb-8 flex items-center gap-3 font-montserrat text-[10px] uppercase tracking-[0.28em] text-amber-500">
           <span className="h-px w-8 bg-amber-400" />
           Edición piloto · Tucumán
         </div>
@@ -95,7 +95,7 @@ export default function EditorialPage() {
           <div className="relative z-10" data-hero-copy>
             <p className="mb-5 font-montserrat text-xs uppercase tracking-[0.22em] text-white/45">Cultura · Música · Experiencias</p>
             <h1 className="max-w-3xl font-bebas text-[clamp(4.5rem,10vw,9rem)] leading-[0.82] tracking-[0.015em]">
-              La escena<br />se <span className="text-amber-300">construye.</span>
+              La escena<br />se <span className="text-amber-500">construye.</span>
             </h1>
             <p className="mt-8 max-w-xl font-montserrat text-base leading-8 text-white/65 sm:text-lg">
               Una mirada sobre las personas, los espacios y las ideas que hacen posible la cultura. Lo que sucede arriba del escenario y todo lo que empieza mucho antes.
@@ -124,7 +124,7 @@ export default function EditorialPage() {
       <section id="historia" data-reveal className="scroll-mt-24 border-y border-white/10 bg-[#131313]">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[0.7fr_1.3fr]">
           <div>
-            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">01 / Historia principal</p>
+            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-500">01 / Historia principal</p>
             <p className="mt-5 font-bebas text-5xl leading-none sm:text-6xl">UNA ESCENA<br />EN MOVIMIENTO.</p>
           </div>
           <div className="max-w-3xl">
@@ -146,7 +146,7 @@ export default function EditorialPage() {
       <section id="archivo" data-reveal className="scroll-mt-24 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
         <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
-            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">02 / Memoria visual</p>
+            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-500">02 / Memoria visual</p>
             <h2 className="mt-4 font-bebas text-6xl leading-none sm:text-7xl">Lo que nos reúne.</h2>
           </div>
           <p className="max-w-sm font-montserrat text-sm leading-6 text-white/50">
@@ -175,9 +175,9 @@ export default function EditorialPage() {
                 <span className="absolute left-4 top-4 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">0{item.edition}</span>
               </div>
               <h3 className="mt-4 font-bebas text-3xl tracking-wide">{item.title}</h3>
-              <p className="mt-1 font-montserrat text-[10px] text-amber-200">{item.date}</p>
+              <p className="mt-1 font-montserrat text-[10px] text-amber-400">{item.date}</p>
               <p className="mt-1 font-montserrat text-[10px] text-white/45">{item.venue}</p>
-              <a href={item.source} target="_blank" rel="noreferrer" className="mt-3 inline-block font-montserrat text-[9px] uppercase tracking-[0.14em] text-white/45 underline decoration-white/20 underline-offset-4 transition hover:text-amber-200">
+              <a href={item.source} target="_blank" rel="noreferrer" className="mt-3 inline-block font-montserrat text-[9px] uppercase tracking-[0.14em] text-white/45 underline decoration-white/20 underline-offset-4 transition hover:text-amber-400">
                 {item.sourceLabel} ↗
               </a>
             </article>
@@ -188,14 +188,14 @@ export default function EditorialPage() {
       <section id="agenda" data-reveal className="scroll-mt-24 border-y border-white/10 bg-[#131313]">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1fr] md:items-center">
           <div>
-            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">03 / Agenda curada</p>
+            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-500">03 / Agenda curada</p>
             <h2 className="mt-4 font-bebas text-6xl leading-none sm:text-7xl">Hay cosas<br />por descubrir.</h2>
           </div>
-          <div className="border-l border-amber-300/50 pl-6">
+          <div className="border-l border-amber-500/50 pl-6">
             <p className="font-montserrat text-sm leading-7 text-white/60">
               La agenda reunirá propuestas culturales con fecha, lugar y fuente oficial confirmados. En este prototipo no se muestran eventos futuros hasta contar con información vigente.
             </p>
-            <p className="mt-5 font-montserrat text-[9px] uppercase tracking-[0.18em] text-amber-200">Próximamente · Agenda verificada</p>
+            <p className="mt-5 font-montserrat text-[9px] uppercase tracking-[0.18em] text-amber-400">Próximamente · Agenda verificada</p>
           </div>
         </div>
       </section>
@@ -203,17 +203,17 @@ export default function EditorialPage() {
       <section id="contacto" data-reveal className="scroll-mt-24 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
-            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">04 / Conectar</p>
+            <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-500">04 / Conectar</p>
             <h2 className="mt-4 font-bebas text-6xl leading-none sm:text-7xl">Hagamos que<br />suceda.</h2>
           </div>
           <div className="grid gap-4">
-            <a href="mailto:diezproducciones.arg@gmail.com?subject=Consulta%20editorial%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-300">
-              <span className="font-montserrat text-[9px] uppercase tracking-[0.2em] text-amber-300">Audiencia · artistas · comunidad</span>
+            <a href="mailto:diezproducciones.arg@gmail.com?subject=Consulta%20editorial%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-500">
+              <span className="font-montserrat text-[9px] uppercase tracking-[0.2em] text-amber-500">Audiencia · artistas · comunidad</span>
               <span className="mt-3 block font-bebas text-3xl">Proponer una historia o colaborar ↗</span>
               <span className="mt-2 block font-montserrat text-xs text-white/45">Contacto editorial y cultural</span>
             </a>
-            <a href="mailto:diezproducciones.arg@gmail.com?subject=Produccion%20y%20colaboraciones%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-300">
-              <span className="font-montserrat text-[9px] uppercase tracking-[0.2em] text-amber-300">Marcas · espacios · productores</span>
+            <a href="mailto:diezproducciones.arg@gmail.com?subject=Produccion%20y%20colaboraciones%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-500">
+              <span className="font-montserrat text-[9px] uppercase tracking-[0.2em] text-amber-500">Marcas · espacios · productores</span>
               <span className="mt-3 block font-bebas text-3xl">Consultar por producción ↗</span>
               <span className="mt-2 block font-montserrat text-xs text-white/45">Proyectos, alianzas y experiencias</span>
             </a>
