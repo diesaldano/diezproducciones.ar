@@ -67,26 +67,26 @@ export default function EditorialPage() {
   return (
     <main className="editorial-page min-h-screen overflow-clip bg-[#0b0b0b] text-[#f3f0e9]">
       <EditorialMotion />
-      <div className="border-b border-white/10 bg-[#151515] px-4 py-2 text-center font-montserrat text-[10px] uppercase tracking-[0.22em] text-amber-300">
+      <div className="border-b border-white/10 bg-[#151515] px-4 py-2 text-center font-montserrat text-[10px] uppercase tracking-[0.22em] text-amber-500">
         Prototipo editorial · contenido y material sujetos a verificación
       </div>
 
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0b0b0b]/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-          <Link href="/" aria-label="DIEZ, volver al inicio" className="font-bebas text-3xl tracking-[0.16em] text-white">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-8 sm:py-4">
+          <a href="#portada" aria-label="DIEZ, ir al inicio de Editorial" className="shrink-0 font-bebas text-3xl tracking-[0.16em] text-white">
             DIEZ<span className="text-amber-400">.</span>
-          </Link>
-          <nav aria-label="Navegación principal" className="flex items-center gap-4 font-montserrat text-[10px] uppercase tracking-[0.16em] sm:gap-7 sm:text-xs">
-            <Link href="/" className="text-white/60 transition hover:text-white">Inicio</Link>
-            <a href="#portada" className="text-amber-300">Editorial</a>
-            <a href="#agenda" className="text-white/60 transition hover:text-white">Agenda</a>
-            <a href="#archivo" className="text-white/60 transition hover:text-white">Archivo</a>
-            <a href="#contacto" className="hidden text-white/60 transition hover:text-white sm:inline">Contacto</a>
+          </a>
+          <nav aria-label="Navegación de esta página" className="scrollbar-hide flex min-w-0 max-w-[78vw] flex-nowrap items-center gap-3 overflow-x-auto whitespace-nowrap font-montserrat text-[9px] uppercase tracking-[0.12em] sm:max-w-none sm:gap-6 sm:text-[10px] sm:tracking-[0.16em]">
+            <a href="#portada" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Inicio</a>
+            <a href="#historia" className="shrink-0 px-1 py-2 text-amber-500 transition hover:text-amber-400">Editorial</a>
+            <a href="#agenda" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Agenda</a>
+            <a href="#archivo" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Archivo</a>
+            <a href="#contacto" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Contacto</a>
           </nav>
         </div>
       </header>
 
-      <section id="portada" className="mx-auto max-w-7xl px-5 pb-16 pt-12 sm:px-8 sm:pb-24 sm:pt-20">
+      <section id="portada" className="scroll-mt-24 mx-auto max-w-7xl px-5 pb-16 pt-12 sm:px-8 sm:pb-24 sm:pt-20">
         <div className="mb-8 flex items-center gap-3 font-montserrat text-[10px] uppercase tracking-[0.28em] text-amber-300">
           <span className="h-px w-8 bg-amber-400" />
           Edición piloto · Tucumán
@@ -100,7 +100,7 @@ export default function EditorialPage() {
             <p className="mt-8 max-w-xl font-montserrat text-base leading-8 text-white/65 sm:text-lg">
               Una mirada sobre las personas, los espacios y las ideas que hacen posible la cultura. Lo que sucede arriba del escenario y todo lo que empieza mucho antes.
             </p>
-            <a href="#historia" className="mt-9 inline-flex border border-amber-300 px-6 py-4 font-montserrat text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-200 transition hover:bg-amber-300 hover:text-black">
+            <a href="#historia" className="mt-9 inline-flex border border-amber-500 px-6 py-4 font-montserrat text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-400 transition hover:bg-amber-500 hover:text-black">
               Explorar la edición <span aria-hidden="true" className="ml-5">↘</span>
             </a>
           </div>
@@ -121,7 +121,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="historia" data-reveal className="border-y border-white/10 bg-[#131313]">
+      <section id="historia" data-reveal className="scroll-mt-24 border-y border-white/10 bg-[#131313]">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[0.7fr_1.3fr]">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">01 / Historia principal</p>
@@ -143,7 +143,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="archivo" data-reveal className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
+      <section id="archivo" data-reveal className="scroll-mt-24 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
         <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">02 / Memoria visual</p>
@@ -164,7 +164,7 @@ export default function EditorialPage() {
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     quality={75}
-                    className="object-cover transition duration-700 group-hover:scale-105"
+                    className="object-cover transition duration-700 group-hover:scale-105"\n                    data-editorial-photo
                   />
                 ) : (
                   <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
@@ -185,7 +185,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="agenda" data-reveal className="border-y border-white/10 bg-[#131313]">
+      <section id="agenda" data-reveal className="scroll-mt-24 border-y border-white/10 bg-[#131313]">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1fr] md:items-center">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">03 / Agenda curada</p>
@@ -200,7 +200,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="contacto" data-reveal className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
+      <section id="contacto" data-reveal className="scroll-mt-24 mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">04 / Conectar</p>
