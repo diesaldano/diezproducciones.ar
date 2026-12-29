@@ -29,9 +29,9 @@ export function InfoEventoSection() {
     {
       icon: '📞',
       title: 'CONTACTO',
-      content: ['diezproducciones.arg@gmail.com', 'salamanca.prod.tuc@gmail.com'],
+      content: ['diezproducciones.arg@gmail.com'],
       link: 'ESCRIBIR',
-      href: 'mailto:diezproducciones.arg@gmail.com?cc=salamanca.prod.tuc@gmail.com&subject=Consulta%20AUTOS%20ROBADOS%20Tucumán',
+      href: 'mailto:diezproducciones.arg@gmail.com?subject=Consulta%20AUTOS%20ROBADOS%20Tucumán',
     },
   ];
 
