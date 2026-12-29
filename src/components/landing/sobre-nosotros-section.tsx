@@ -28,7 +28,7 @@ export function SobreNosotrosSection() {
                 Hacemos eventos que <span className="text-amber-500 font-semibold">importan</span>.
               </p>
               <p className="text-base">
-                Por detrás de cada show está <span className="text-amber-500 font-semibold">Salamanca Producciones + DIEZ Producciones</span>, dos equipos con experiencia sólida en gestión cultural y producción integral de espectáculos. Trabajamos cada detalle para impulsar propuestas de calidad y fortalecer la escena musical independiente en el norte argentino.
+                Somos DIEZ Producciones, un equipo dedicado a la gestión cultural y la producción integral de espectáculos. Trabajamos cada detalle para impulsar propuestas de calidad y fortalecer la escena musical independiente en el norte argentino. Trabajamos cada detalle para impulsar propuestas de calidad y fortalecer la escena musical independiente en el norte argentino.
               </p>
               <p className="text-base">
                 Desde hace años organizamos las mejores experiencias de rock argentino. Bandas sin filtro, público apasionado, y un ambiente que te marca para siempre. Estamos enfocados en hacer de cada evento un momento único que trascienda.
