@@ -33,24 +33,20 @@ export const viewport: Viewport = {
 // Complete SEO metadata
 export const metadata: Metadata = {
   metadataBase: new URL("https://diezproducciones.ar"),
-  title: "DIEZ PRODUCCIONES - Autos Robados | Entradas y Bebidas",
-  description: "Conocé a Autos Robados en vivo. Sonido crudo, sin filtro. Entradas y bebidas disponibles. Diez Producciones presenta.",
+  title: "DIEZ PRODUCCIONES | Producción de espectáculos en Tucumán",
+  description: "DIEZ Producciones. Producción de espectáculos, música y experiencias en vivo en Tucumán, Argentina.",
   keywords: [
-    "Autos Robados",
-    "concierto",
-    "rock",
-    "entradas",
-    "bebidas",
     "Diez Producciones",
-    "evento en vivo",
+    "producción de espectáculos",
+    "producción de eventos",
+    "música en vivo",
+    "gestión cultural",
     "Tucumán",
-    "argentina"
+    "Argentina"
   ],
   authors: [{ name: "Diez Producciones" }],
   creator: "Diez Producciones",
   publisher: "Diez Producciones",
-  category: "Event",
-  classification: "Music Event",
   robots: {
     index: true,
     follow: true,
@@ -71,14 +67,14 @@ export const metadata: Metadata = {
     locale: "es_AR",
     url: "https://diezproducciones.ar",
     siteName: "Diez Producciones",
-    title: "DIEZ PRODUCCIONES - Autos Robados | Entradas",
-    description: "Sonido crudo, sin filtro. Escena independiente que mueve. Entradas y bebidas disponibles.",
+    title: "DIEZ PRODUCCIONES | Producción de espectáculos",
+    description: "Producción de espectáculos, música y experiencias en vivo en Tucumán, Argentina.",
     images: [
       {
         url: "/fotos/foto-promo.jpg",
         width: 1200,
         height: 630,
-        alt: "Autos Robados - Diez Producciones",
+        alt: "DIEZ Producciones",
         type: "image/jpeg",
       },
     ],
@@ -87,8 +83,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@diezproducciones.ar",
     creator: "@diezproducciones.ar",
-    title: "DIEZ PRODUCCIONES - Autos Robados | Entradas",
-    description: "Sonido crudo, sin filtro. Escena independiente que mueve.",
+    title: "DIEZ PRODUCCIONES | Producción de espectáculos",
+    description: "Producción de espectáculos, música y experiencias en vivo en Tucumán, Argentina.",
     images: ["/fotos/foto-promo.jpg"],
   },
   other: {
@@ -122,49 +118,24 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         
-        {/* Prefetch critical libraries */}
-        <link rel="prefetch" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" as="script" />
-        <link rel="prefetch" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" as="script" />
-        
-        {/* Prefetch hero video poster for better perceived performance */}
-        <link rel="prefetch" href="/video/hero-fallback.jpg" as="image" imageSrcSet="/video/hero-fallback.jpg" />
-        
-        {/* DNS prefetch for external resources */}
-        <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
+        {/* DNS prefetch for services used by the site */}
         <link rel="dns-prefetch" href="https://supabase.co" />
-        {/* Schema.org structured data for Event */}
+        {/* Institutional structured data */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "MusicEvent",
-              name: "Autos Robados - Diez Producciones",
-              description: "Sonido crudo, sin filtro. Escena independiente que mueve.",
-              startDate: "2025-04-24T21:00:00-03:00",
-              endDate: "2025-04-24T23:59:00-03:00",
-              location: {
-                "@type": "Place",
-                name: "Diva Rock",
-                address: {
-                  "@type": "PostalAddress",
-                  streetAddress: "Rivadavia 13200",
-                  addressLocality: "Buenos Aires",
-                  addressCountry: "AR",
-                },
+              "@type": "Organization",
+              name: "DIEZ Producciones",
+              url: "https://diezproducciones.ar",
+              email: "diezproducciones.arg@gmail.com",
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: "Tucumán",
+                addressCountry: "AR"
               },
-              organizer: {
-                "@type": "Organization",
-                name: "Diez Producciones",
-                url: "https://diezproducciones.ar",
-              },
-              offers: {
-                "@type": "Offer",
-                url: "https://preventa.diezproducciones.ar",
-                availability: "https://schema.org/PreOrder",
-                priceCurrency: "ARS",
-                price: "25000",
-              },
+              sameAs: ["https://www.instagram.com/diezproducciones.ar/"]
             }),
           }}
         />
