@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 
@@ -102,18 +101,11 @@ export default function EditorialPage() {
               Explorar la edición <span aria-hidden="true" className="ml-5">↘</span>
             </a>
           </div>
-          <div className="relative aspect-[4/5] overflow-hidden bg-[#242424] sm:aspect-[5/4] lg:aspect-[4/5]">
-            <Image
-              src="/fotos/gallery-uno.jpg"
-              alt="Imagen de referencia para la portada editorial de DIEZ"
-              fill
-              priority
-              sizes="(max-width: 1024px) 100vw, 45vw"
-              className="object-cover opacity-80"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/10" />
-            <div className="absolute bottom-5 left-5 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">
-              Imagen provisoria · reemplazar por fotografía autorizada
+          <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424] sm:aspect-[5/4] lg:aspect-[4/5]">
+            <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
+              <span aria-hidden="true" className="text-4xl text-white/20">＋</span>
+              <span className="font-montserrat text-[10px] uppercase tracking-[0.2em] text-white/45">Fotografía pendiente</span>
+              <span className="font-montserrat text-[9px] text-white/25">Material original de DIEZ</span>
             </div>
           </div>
         </div>
@@ -154,10 +146,12 @@ export default function EditorialPage() {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {archiveItems.map((item) => (
             <article key={item.edition} className="group">
-              <div className="relative aspect-[4/5] overflow-hidden bg-[#222]">
-                <Image src={item.image} alt={item.imageAlt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover opacity-75 transition duration-500 group-hover:scale-105 group-hover:opacity-95" />
+              <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424]">
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
+                  <span aria-hidden="true" className="text-3xl text-white/20">＋</span>
+                  <span className="font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/45">Foto pendiente</span>
+                </div>
                 <span className="absolute left-4 top-4 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">0{item.edition}</span>
-                <span className="absolute bottom-4 left-4 font-montserrat text-[9px] uppercase tracking-[0.16em] text-white/70">Fotografía provisoria</span>
               </div>
               <h3 className="mt-4 font-bebas text-3xl tracking-wide">{item.title}</h3>
               <p className="mt-1 font-montserrat text-[10px] text-amber-200">{item.date}</p>
