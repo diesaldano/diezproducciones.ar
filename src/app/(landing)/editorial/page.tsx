@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 
@@ -24,8 +25,8 @@ const archiveItems = [
     edition: '01',
     date: '24 de abril de 2026',
     venue: 'Diva Rock · Tucumán',
-    image: '/fotos/gallery-uno.jpg',
-    imageAlt: 'Fotografía pendiente de selección para la fecha de Autos Robados de abril',
+    image: '/images/editorial/autos-robados/publico-con-remera-01.jpeg',
+    imageAlt: 'Público durante una fecha de Autos Robados; fotografía del archivo DIEZ.',
     source: 'https://diezproducciones.ar/',
     sourceLabel: 'Archivo histórico de DIEZ',
   },
@@ -34,8 +35,8 @@ const archiveItems = [
     edition: '02',
     date: '29 de agosto de 2026',
     venue: 'La Gesta Cultural · Tucumán',
-    image: '/fotos/gallery-dos.jpg',
-    imageAlt: 'Fotografía pendiente de selección para la fecha de Eslavos',
+    image: '/images/editorial/eslavos/afiche-29-agosto.jpeg',
+    imageAlt: 'Afiche de la fecha de Eslavos del 29 de agosto de 2026.',
     source: 'https://www.lagaceta.com.ar/nota/1151125/espectaculos/eslavos-llega-primera-vez-tucuman-todo-sobre-show-marcos-lescano.html',
     sourceLabel: 'Cobertura de La Gaceta',
   },
@@ -44,8 +45,8 @@ const archiveItems = [
     edition: '03',
     date: '4 de septiembre de 2026',
     venue: 'La Gesta Cultural · Tucumán',
-    image: '/fotos/gallery-tres.jpg',
-    imageAlt: 'Fotografía pendiente de selección para la fecha de La Grecia',
+    image: '',
+    imageAlt: 'Fotografía pendiente de identificar para la fecha de La Grecia.',
     source: 'https://www.setlist.fm/setlists/la-grecia-2beecc3a.html',
     sourceLabel: 'Registro público de la fecha',
   },
@@ -54,8 +55,8 @@ const archiveItems = [
     edition: '04',
     date: '16 de octubre de 2026',
     venue: 'Diva Rock · Tucumán',
-    image: '/fotos/gallery-cuatro.jpg',
-    imageAlt: 'Fotografía pendiente de selección para la segunda fecha de Autos Robados',
+    image: '/images/editorial/autos-robados/afiche-16-octubre.jpeg',
+    imageAlt: 'Afiche de Autos Robados en Diva Rock del 16 de octubre de 2026.',
     source: 'https://www.lagaceta.com.ar/nota/1158253/cultura/fenomeno-autos-robados-suma-otro-capitulo-tucuman.html',
     sourceLabel: 'Cobertura de La Gaceta',
   },
@@ -102,11 +103,17 @@ export default function EditorialPage() {
             </a>
           </div>
           <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424] sm:aspect-[5/4] lg:aspect-[4/5]">
-            <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
-              <span aria-hidden="true" className="text-4xl text-white/20">＋</span>
-              <span className="font-montserrat text-[10px] uppercase tracking-[0.2em] text-white/45">Fotografía pendiente</span>
-              <span className="font-montserrat text-[9px] text-white/25">Material original de DIEZ</span>
-            </div>
+            <Image
+              src="/images/editorial/autos-robados/banda-en-vivo-01.jpeg"
+              alt="Autos Robados en vivo, fotografía del archivo de DIEZ."
+              fill
+              priority
+              sizes="(max-width: 1024px) 100vw, 45vw"
+              quality={80}
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+            <span className="absolute bottom-4 left-4 font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/80">Archivo fotográfico DIEZ</span>
           </div>
         </div>
       </section>
@@ -147,10 +154,21 @@ export default function EditorialPage() {
           {archiveItems.map((item) => (
             <article key={item.edition} className="group">
               <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424]">
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
-                  <span aria-hidden="true" className="text-3xl text-white/20">＋</span>
-                  <span className="font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/45">Foto pendiente</span>
-                </div>
+                {item.image ? (
+                  <Image
+                    src={item.image}
+                    alt={item.imageAlt}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    quality={75}
+                    className="object-cover transition duration-700 group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
+                    <span aria-hidden="true" className="text-3xl text-white/20">＋</span>
+                    <span className="font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/45">Foto pendiente de identificar</span>
+                  </div>
+                )}
                 <span className="absolute left-4 top-4 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">0{item.edition}</span>
               </div>
               <h3 className="mt-4 font-bebas text-3xl tracking-wide">{item.title}</h3>
