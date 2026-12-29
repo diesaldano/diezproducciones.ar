@@ -50,7 +50,7 @@ Las publicaciones externas se usan como referencias y se enlazan con atribución
 
 ## Límites intencionales del prototipo
 
-- Las fotografías se representan con placeholders grises neutros. No se muestran imágenes temporales ni se presume correspondencia o autorización; se reemplazarán con material original aportado por DIEZ.
+- Se incorporó una primera selección de fotografías y afiches originales del archivo DIEZ. Las tomas no identificadas se mantienen en archivo general y no se atribuyen a La Grecia ni a una fecha sin confirmación.
 - Los créditos, grilla completa, horarios y datos de producción requieren revisión interna.
 - No se cargan entrevistas, testimonios, agenda futura, cifras ni declaraciones ficticias.
 - Los enlaces comerciales apuntan al correo institucional existente con asuntos diferenciados. No se crea un CRM ni se guardan datos.
@@ -61,7 +61,7 @@ Las publicaciones externas se usan como referencias y se enlazan con atribución
 
 1. Validar continuidad de tipografía, contraste, paleta y tono con la landing institucional.
 2. Revisar navegación en móvil, tablet y desktop.
-3. Reemplazar los placeholders por fotografías originales autorizadas y revisar recortes y pertinencia.
+3. Completar el etiquetado de las fotografías de La Grecia y de las tomas generales de escenario/público; revisar recortes y pertinencia.
 4. Confirmar nombres, fechas, sedes, grilla completa, horarios y créditos.
 5. Aprobar los dos recorridos de conversión y los destinatarios reales de contacto.
 6. Validar accesibilidad, foco de teclado, enlaces, metadatos, sitemap y rendimiento.
@@ -79,6 +79,12 @@ Las publicaciones externas se usan como referencias y se enlazan con atribución
 - SEO técnico revisado (canonical, sitemap, robots, Open Graph, datos estructurados por tipo de contenido).
 - Pull request aprobado y merge autorizado explícitamente.
 
+## Actualización de activos fotográficos
+
+El Founder confirmó que el material fotográfico es propio de DIEZ y autorizó su uso. Se creó `docs/platform/EDITORIAL-PHOTO-CATALOG.md` con clasificación preliminar, rutas y pendientes de etiquetado. Se renombraron los archivos con categorías de trabajo; una captura de historia/red social fue retirada del directorio público y las referencias de prensa/afiche ajenas al archivo confirmado se movieron fuera de `public/`.
+
+La portada y parte del archivo ya utilizan `next/image`, con tamaños responsivos y calidad configurada. La ficha de La Grecia conserva el placeholder hasta identificar sin dudas las fotografías correspondientes. Los originales se conservan sin recomprimir en esta iteración; Next.js entrega variantes optimizadas bajo demanda.
+
 ## Próxima iteración
 
-Incorporar fotografías originales que aporte DIEZ, producir la crónica con testimonios del equipo y completar las fichas de cada evento. No desplegar ni fusionar hasta aprobación expresa.
+Completar el etiquetado de las tomas de La Grecia, producir la crónica con testimonios del equipo y completar las fichas. La integración a `main` fue solicitada expresamente por el Founder; cualquier publicación/despliegue de producción debe revisarse como consecuencia separada.
