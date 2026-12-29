@@ -20,10 +20,46 @@ export const metadata: Metadata = {
 };
 
 const archiveItems = [
-  { title: 'Lago', note: 'Fecha y créditos por verificar', image: '/fotos/gallery-uno.jpg' },
-  { title: 'La Grecia', note: 'Fecha y créditos por verificar', image: '/fotos/gallery-dos.jpg' },
-  { title: 'Autos Robados · edición 01', note: 'Fecha y créditos por verificar', image: '/fotos/gallery-tres.jpg' },
-  { title: 'Autos Robados · edición 02', note: 'Fecha y créditos por verificar', image: '/fotos/gallery-cuatro.jpg' },
+  {
+    title: 'Autos Robados',
+    edition: '01',
+    date: '24 de abril de 2026',
+    venue: 'Diva Rock · Tucumán',
+    image: '/fotos/gallery-uno.jpg',
+    imageAlt: 'Fotografía pendiente de selección para la fecha de Autos Robados de abril',
+    source: 'https://diezproducciones.ar/',
+    sourceLabel: 'Archivo histórico de DIEZ',
+  },
+  {
+    title: 'Eslavos',
+    edition: '02',
+    date: '29 de agosto de 2026',
+    venue: 'La Gesta Cultural · Tucumán',
+    image: '/fotos/gallery-dos.jpg',
+    imageAlt: 'Fotografía pendiente de selección para la fecha de Eslavos',
+    source: 'https://www.lagaceta.com.ar/nota/1151125/espectaculos/eslavos-llega-primera-vez-tucuman-todo-sobre-show-marcos-lescano.html',
+    sourceLabel: 'Cobertura de La Gaceta',
+  },
+  {
+    title: 'La Grecia',
+    edition: '03',
+    date: '4 de septiembre de 2026',
+    venue: 'La Gesta Cultural · Tucumán',
+    image: '/fotos/gallery-tres.jpg',
+    imageAlt: 'Fotografía pendiente de selección para la fecha de La Grecia',
+    source: 'https://www.setlist.fm/setlist/la-grecia/2026/la-gesta-cultural-san-miguel-de-tucuman-argentina-3b5f1c1.html',
+    sourceLabel: 'Registro público de la fecha',
+  },
+  {
+    title: 'Autos Robados',
+    edition: '04',
+    date: '16 de octubre de 2026',
+    venue: 'Diva Rock · Tucumán',
+    image: '/fotos/gallery-cuatro.jpg',
+    imageAlt: 'Fotografía pendiente de selección para la segunda fecha de Autos Robados',
+    source: 'https://www.lagaceta.com.ar/nota/1158253/cultura/fenomeno-autos-robados-suma-otro-capitulo-tucuman.html',
+    sourceLabel: 'Cobertura de La Gaceta',
+  },
 ];
 
 export default function EditorialPage() {
@@ -94,12 +130,12 @@ export default function EditorialPage() {
               La cultura no aparece de un día para otro. Se construye con artistas, productores, espacios, equipos y públicos que deciden encontrarse.
             </p>
             <p className="mt-6 font-montserrat text-sm leading-7 text-white/55">
-              Esta nota de apertura propone escuchar a quienes forman parte de la escena local: cómo empiezan los proyectos, qué los sostiene y qué imaginan para lo que viene. El texto final se producirá a partir de entrevistas y fuentes verificadas.
+              Esta primera edición toma como punto de partida cuatro fechas producidas durante 2026: dos encuentros con Autos Robados, la llegada de Eslavos a Tucumán y la presentación de La Grecia. No busca contar solamente quién subió al escenario, sino recuperar el trabajo, los vínculos y las decisiones que hacen posible cada encuentro. La crónica final se completará con testimonios y fotografías del equipo.
             </p>
             <div className="mt-8 flex flex-wrap gap-3 font-montserrat text-[9px] uppercase tracking-[0.16em] text-white/40">
-              <span className="border border-white/15 px-3 py-2">Entrevistas pendientes</span>
-              <span className="border border-white/15 px-3 py-2">Investigación en curso</span>
-              <span className="border border-white/15 px-3 py-2">Borrador editorial</span>
+              <span className="border border-white/15 px-3 py-2">Archivo 2026</span>
+              <span className="border border-white/15 px-3 py-2">Fuentes identificadas</span>
+              <span className="border border-white/15 px-3 py-2">Fotografías pendientes</span>
             </div>
           </div>
         </div>
@@ -112,18 +148,23 @@ export default function EditorialPage() {
             <h2 className="mt-4 font-bebas text-6xl leading-none sm:text-7xl">Lo que nos reúne.</h2>
           </div>
           <p className="max-w-sm font-montserrat text-sm leading-6 text-white/50">
-            Un recorrido por encuentros producidos por DIEZ. Las imágenes y sus datos se reemplazarán o confirmarán antes de publicar.
+            Cuatro fechas del recorrido de DIEZ durante 2026. Las fotografías originales, los créditos y los detalles de producción se completarán con el material del equipo.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {archiveItems.map((item, index) => (
-            <article key={item.title} className="group">
+          {archiveItems.map((item) => (
+            <article key={item.edition} className="group">
               <div className="relative aspect-[4/5] overflow-hidden bg-[#222]">
-                <Image src={item.image} alt={`Imagen provisoria para ${item.title}`} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover opacity-75 transition duration-500 group-hover:scale-105 group-hover:opacity-95" />
-                <span className="absolute left-4 top-4 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">0{index + 1}</span>
+                <Image src={item.image} alt={item.imageAlt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover opacity-75 transition duration-500 group-hover:scale-105 group-hover:opacity-95" />
+                <span className="absolute left-4 top-4 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">0{item.edition}</span>
+                <span className="absolute bottom-4 left-4 font-montserrat text-[9px] uppercase tracking-[0.16em] text-white/70">Fotografía provisoria</span>
               </div>
               <h3 className="mt-4 font-bebas text-3xl tracking-wide">{item.title}</h3>
-              <p className="mt-1 font-montserrat text-[10px] text-white/40">{item.note}</p>
+              <p className="mt-1 font-montserrat text-[10px] text-amber-200">{item.date}</p>
+              <p className="mt-1 font-montserrat text-[10px] text-white/45">{item.venue}</p>
+              <a href={item.source} target="_blank" rel="noreferrer" className="mt-3 inline-block font-montserrat text-[9px] uppercase tracking-[0.14em] text-white/45 underline decoration-white/20 underline-offset-4 transition hover:text-amber-200">
+                {item.sourceLabel} ↗
+              </a>
             </article>
           ))}
         </div>
