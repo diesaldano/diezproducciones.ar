@@ -2,7 +2,7 @@ import Image from 'next/image';
 
 export function SobreNosotrosSection() {
   return (
-    <section className="w-full border-y border-zinc-800 bg-zinc-950 px-6 py-20 md:py-28">
+    <section data-home-reveal className="w-full border-y border-zinc-800 bg-zinc-950 px-6 py-20 md:py-28">
       <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-[0.8fr_1.2fr] md:gap-20">
         <div className="flex items-center justify-center">
           <Image

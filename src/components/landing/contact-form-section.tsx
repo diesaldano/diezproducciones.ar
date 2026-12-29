@@ -119,7 +119,7 @@ export function ContactFormSection() {
   };
 
   return (
-    <section ref={sectionRef} className="w-full bg-black py-16 md:py-24 lg:py-32">
+    <section ref={sectionRef} data-home-reveal className="w-full bg-black py-16 md:py-24 lg:py-32">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-12 text-center">
