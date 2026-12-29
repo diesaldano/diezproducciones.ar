@@ -112,7 +112,8 @@ export default function EditorialPage() {
               priority
               sizes="(max-width: 1024px) 100vw, 45vw"
               quality={80}
-              className="object-cover"
+              className="object-cover will-change-transform"
+              data-parallax-image
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
             <span className="absolute bottom-4 left-4 font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/80">Archivo fotográfico DIEZ</span>
