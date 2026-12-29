@@ -11,7 +11,7 @@ const images = [
 
 export function GaleriaSection() {
   return (
-    <section id="galeria" className="w-full bg-black px-4 py-16 sm:px-6 md:py-24">
+    <section id="galeria" data-home-reveal className="w-full bg-black px-4 py-16 sm:px-6 md:py-24">
       <div className="mx-auto max-w-7xl">
         <div className="mb-10 flex flex-col items-center text-center">
           <p className="mb-3 font-montserrat text-xs font-semibold uppercase tracking-[0.3em] text-amber-500">
@@ -25,22 +25,25 @@ export function GaleriaSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3">
+        <div data-home-gallery className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3">
           {images.map((image, index) => (
             <figure
               key={image.src}
               className={`group relative aspect-[4/5] overflow-hidden bg-zinc-900 ${index === 0 ? 'col-span-2 aspect-[8/5] md:col-span-1 md:aspect-[4/5]' : ''}`}
             >
-              <Image
-                src={image.src}
-                alt={image.alt}
-                fill
-                sizes="(max-width: 768px) 50vw, 33vw"
-                quality={78}
-                loading="lazy"
-                className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/25 to-transparent opacity-70" />
+              <div data-home-photo className="absolute inset-0 will-change-transform">
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  sizes="(max-width: 768px) 50vw, 33vw"
+                  quality={78}
+                  loading="lazy"
+                  className="object-cover transition-transform duration-700 group-hover:scale-[1.06]"
+                />
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent opacity-80" />
+              <span className="absolute bottom-3 left-3 font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/70">DIEZ · Archivo visual</span>
             </figure>
           ))}
         </div>
