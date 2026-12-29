@@ -1,6 +1,6 @@
 export function InfoEventoSection() {
   return (
-    <section className="w-full bg-black px-6 py-16 md:py-20">
+    <section data-home-reveal id="contacto" className="w-full bg-black px-6 py-16 md:py-20">
       <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
         <p className="mb-3 font-montserrat text-xs font-semibold uppercase tracking-[0.3em] text-amber-500">
           Contacto institucional
