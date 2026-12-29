@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { EditorialMotion } from '@/components/editorial/editorial-motion';
 
 export const metadata: Metadata = {
   title: 'Editorial | DIEZ — Cultura, música y experiencias',
@@ -64,7 +65,8 @@ const archiveItems = [
 
 export default function EditorialPage() {
   return (
-    <main className="min-h-screen bg-[#0b0b0b] text-[#f3f0e9]">
+    <main className="editorial-page min-h-screen overflow-clip bg-[#0b0b0b] text-[#f3f0e9]">
+      <EditorialMotion />
       <div className="border-b border-white/10 bg-[#151515] px-4 py-2 text-center font-montserrat text-[10px] uppercase tracking-[0.22em] text-amber-300">
         Prototipo editorial · contenido y material sujetos a verificación
       </div>
@@ -90,7 +92,7 @@ export default function EditorialPage() {
           Edición piloto · Tucumán
         </div>
         <div className="grid items-end gap-9 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="relative z-10">
+          <div className="relative z-10" data-hero-copy>
             <p className="mb-5 font-montserrat text-xs uppercase tracking-[0.22em] text-white/45">Cultura · Música · Experiencias</p>
             <h1 className="max-w-3xl font-bebas text-[clamp(4.5rem,10vw,9rem)] leading-[0.82] tracking-[0.015em]">
               La escena<br />se <span className="text-amber-300">construye.</span>
@@ -118,7 +120,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="historia" className="border-y border-white/10 bg-[#131313]">
+      <section id="historia" data-reveal className="border-y border-white/10 bg-[#131313]">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[0.7fr_1.3fr]">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">01 / Historia principal</p>
@@ -140,7 +142,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="archivo" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
+      <section id="archivo" data-reveal className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
         <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">02 / Memoria visual</p>
@@ -150,9 +152,9 @@ export default function EditorialPage() {
             Cuatro fechas del recorrido de DIEZ durante 2026. Las fotografías originales, los créditos y los detalles de producción se completarán con el material del equipo.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" data-archive-grid>
           {archiveItems.map((item) => (
-            <article key={item.edition} className="group">
+            <article key={item.edition} data-archive-card className="group [transform-style:preserve-3d]">
               <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424]">
                 {item.image ? (
                   <Image
@@ -182,7 +184,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="agenda" className="border-y border-white/10 bg-[#131313]">
+      <section id="agenda" data-reveal className="border-y border-white/10 bg-[#131313]">
         <div className="mx-auto grid max-w-7xl gap-8 px-5 py-14 sm:px-8 md:grid-cols-[1fr_1fr] md:items-center">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">03 / Agenda curada</p>
@@ -197,7 +199,7 @@ export default function EditorialPage() {
         </div>
       </section>
 
-      <section id="contacto" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
+      <section id="contacto" data-reveal className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
             <p className="font-montserrat text-[10px] uppercase tracking-[0.25em] text-amber-300">04 / Conectar</p>
