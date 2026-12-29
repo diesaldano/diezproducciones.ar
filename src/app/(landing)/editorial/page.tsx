@@ -76,7 +76,7 @@ export default function EditorialPage() {
           <a href="#portada" aria-label="DIEZ, ir al inicio de Editorial" className="shrink-0 font-bebas text-3xl tracking-[0.16em] text-white">
             DIEZ<span className="text-amber-400">.</span>
           </a>
-          <nav aria-label="Navegación de esta página" className="scrollbar-hide flex min-w-0 max-w-[78vw] flex-nowrap items-center gap-3 overflow-x-auto whitespace-nowrap font-montserrat text-[9px] uppercase tracking-[0.12em] sm:max-w-none sm:gap-6 sm:text-[10px] sm:tracking-[0.16em]">
+          <nav aria-label="Navegación de esta página" className="scrollbar-hide flex min-w-0 max-w-[calc(100vw-7rem)] flex-1 flex-nowrap items-center gap-3 overflow-x-auto whitespace-nowrap font-montserrat text-[9px] uppercase tracking-[0.12em] sm:max-w-none sm:gap-6 sm:text-[10px] sm:tracking-[0.16em]">
             <a href="#portada" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Inicio</a>
             <a href="#historia" className="shrink-0 px-1 py-2 text-amber-500 transition hover:text-amber-400">Editorial</a>
             <a href="#agenda" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Agenda</a>
