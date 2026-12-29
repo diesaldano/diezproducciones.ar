@@ -1,52 +1,40 @@
-'use client';
-
 import Image from 'next/image';
 
 export function SobreNosotrosSection() {
   return (
-    <section className="w-full bg-black py-16 md:py-24">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          {/* Logo */}
-          <div className="h-96 md:h-[500px] bg-gradient-to-br from-black to-black rounded-lg overflow-hidden flex items-center justify-center order-2 md:order-1 shadow-2xl relative">
-            <Image
-              src="/diez.png"
-              alt="Diez Producciones - Logo"
-              width={400}
-              height={400}
-              className="w-3/4 h-3/4 object-contain hover:scale-110 transition-transform duration-500 filter drop-shadow-lg"
-              quality={90}
-              priority
-            />
-          </div>
+    <section className="w-full border-y border-zinc-800 bg-zinc-950 px-6 py-20 md:py-28">
+      <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-[0.8fr_1.2fr] md:gap-20">
+        <div className="flex items-center justify-center">
+          <Image
+            src="/diez.png"
+            alt="DIEZ Producciones"
+            width={360}
+            height={360}
+            className="h-52 w-52 object-contain sm:h-64 sm:w-64"
+          />
+        </div>
 
-          {/* Text */}
-          <div className="space-y-6 order-1 md:order-2">
-            
-            <div className="space-y-4 font-montserrat text-gray-300 leading-relaxed">
-              <p className="text-lg">
-                Hacemos eventos que <span className="text-amber-500 font-semibold">importan</span>.
-              </p>
-              <p className="text-base">
-                Somos DIEZ Producciones, un equipo dedicado a la gestión cultural y la producción integral de espectáculos. Trabajamos cada detalle para impulsar propuestas de calidad y fortalecer la escena musical independiente en el norte argentino. Trabajamos cada detalle para impulsar propuestas de calidad y fortalecer la escena musical independiente en el norte argentino.
-              </p>
-              <p className="text-base">
-                Desde hace años organizamos las mejores experiencias de rock argentino. Bandas sin filtro, público apasionado, y un ambiente que te marca para siempre. Estamos enfocados en hacer de cada evento un momento único que trascienda.
-              </p>
-              <p className="text-base">
-                En este evento vas a encontrar bebidas al mejor precio, sin complicaciones. Solo gente real disfrutando de lo que ama, en el lugar indicado en el momento indicado.
-              </p>
-            </div>
-
-            <div className="pt-4 border-t border-gray-800">
-              <p className="font-montserrat text-amber-500 font-semibold text-lg">
-                ✨ Haciendo historia
-              </p>
-              <p className="font-montserrat text-gray-400 italic mt-2">
-                Esa es nuestra forma de vivir
-              </p>
-            </div>
+        <div className="max-w-2xl">
+          <p className="mb-4 font-montserrat text-xs font-semibold uppercase tracking-[0.3em] text-amber-500">
+            Sobre nosotros
+          </p>
+          <h2 className="font-bebas text-4xl leading-tight tracking-wide text-white sm:text-5xl md:text-6xl">
+            HACEMOS QUE LOS ENCUENTROS SUCEDAN.
+          </h2>
+          <div className="mt-6 space-y-4 font-montserrat text-sm leading-7 text-zinc-300 sm:text-base">
+            <p>
+              Somos DIEZ Producciones, un equipo dedicado a la producción de espectáculos y experiencias en vivo.
+            </p>
+            <p>
+              Trabajamos junto a artistas, espacios y colaboradores para transformar ideas en encuentros reales, cuidando cada detalle y poniendo la música y la cultura en el centro.
+            </p>
+            <p className="text-zinc-400">
+              Gracias a quienes fueron parte de este año, arriba y abajo del escenario. Seguimos preparando lo que viene.
+            </p>
           </div>
+          <p className="mt-8 border-l-2 border-amber-500 pl-4 font-montserrat text-lg font-semibold text-amber-400">
+            Nos vemos en 2027.
+          </p>
         </div>
       </div>
     </section>
