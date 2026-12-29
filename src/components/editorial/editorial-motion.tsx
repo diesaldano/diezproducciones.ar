@@ -60,6 +60,27 @@ export function EditorialMotion() {
           );
         });
 
+        // Archive photography receives a second, slower parallax layer.
+        const archivePhotos = root.querySelectorAll<HTMLElement>('[data-editorial-photo]');
+        archivePhotos.forEach((photo, index) => {
+          gsap.fromTo(
+            photo,
+            { yPercent: index % 2 === 0 ? 5 : -4, scale: 1.08 },
+            {
+              yPercent: index % 2 === 0 ? -5 : 4,
+              scale: 1.02,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: photo,
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: 0.7,
+                invalidateOnRefresh: true,
+              },
+            },
+          );
+        });
+
         // Archive cards arrive as a single visual sequence.
         const archive = root.querySelector<HTMLElement>('[data-archive-grid]');
         if (archive) {
