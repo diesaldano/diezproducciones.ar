@@ -12,7 +12,7 @@ export function LandingFooter() {
         </div>
 
         {/* Contact & Social */}
-        <div className="grid md:grid-cols-2 gap-8 mb-12 items-center justify-items-center">
+        <div className="grid grid-cols-1 gap-8 mb-12 items-center justify-items-center">
           {/* Diez Section */}
           <div className="flex flex-col items-center">
             <h4 className="font-montserrat font-bold text-white text-sm mb-3 text-center">DIEZ PRODUCCIONES</h4>
