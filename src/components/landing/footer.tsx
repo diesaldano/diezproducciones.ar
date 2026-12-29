@@ -14,9 +14,9 @@ export function LandingFooter() {
         <p className="mt-5 font-montserrat text-xs font-semibold uppercase tracking-[0.25em] text-zinc-300">
           Producción de espectáculos · Tucumán, Argentina
         </p>
-        <p className="mt-3 font-bebas text-3xl tracking-wider text-amber-400 sm:text-4xl">
+        <h3 className="mt-3 text-3xl tracking-wider text-amber-400 sm:text-4xl">
           NOS VEMOS EN 2027
-        </p>
+        </h3>
         <div className="mt-8 w-full border-t border-zinc-900 pt-5">
           <p className="font-montserrat text-xs text-zinc-600">
             © 2026 DIEZ Producciones. Todos los derechos reservados.
