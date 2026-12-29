@@ -47,7 +47,7 @@ const archiveItems = [
     venue: 'La Gesta Cultural · Tucumán',
     image: '/fotos/gallery-tres.jpg',
     imageAlt: 'Fotografía pendiente de selección para la fecha de La Grecia',
-    source: 'https://www.setlist.fm/setlist/la-grecia/2026/la-gesta-cultural-san-miguel-de-tucuman-argentina-3b5f1c1.html',
+    source: 'https://www.setlist.fm/setlists/la-grecia-2beecc3a.html',
     sourceLabel: 'Registro público de la fecha',
   },
   {
