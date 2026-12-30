@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { Home, BookOpen, Images, CalendarDays, Mail } from 'lucide-react';
 import { EditorialMotion } from '@/components/editorial/editorial-motion';
 
 export const metadata: Metadata = {
@@ -45,9 +46,9 @@ const archiveItems = [
     title: 'La Grecia',
     edition: '03',
     date: '4 de septiembre de 2026',
-    venue: 'La Gesta Cultural · Tucumán',
-    image: '',
-    imageAlt: 'Fotografía pendiente de identificar para la fecha de La Grecia.',
+    venue: 'La Gesta Cultural · Tucumán (sede final)',
+    image: '/images/editorial/por-identificar/IMG_1665.jpeg',
+    imageAlt: 'Afiche original de La Grecia para el 4 de septiembre de 2026. La fecha se realizó finalmente en La Gesta Cultural, tras un cambio de sede.',
     source: 'https://www.setlist.fm/setlists/la-grecia-2beecc3a.html',
     sourceLabel: 'Registro público de la fecha',
   },
@@ -65,7 +66,7 @@ const archiveItems = [
 
 export default function EditorialPage() {
   return (
-    <main className="editorial-page min-h-screen overflow-clip bg-[#0b0b0b] text-[#f3f0e9]">
+    <main className="editorial-page min-h-screen overflow-clip bg-[#0b0b0b] pb-24 text-[#f3f0e9] sm:pb-0">
       <EditorialMotion />
       <div className="border-b border-white/10 bg-[#151515] px-4 py-2 text-center font-montserrat text-[10px] uppercase tracking-[0.22em] text-amber-500">
         Prototipo editorial · contenido y material sujetos a verificación
@@ -76,7 +77,7 @@ export default function EditorialPage() {
           <a href="#portada" aria-label="DIEZ, ir al inicio de Editorial" className="shrink-0 font-bebas text-3xl tracking-[0.16em] text-white">
             DIEZ<span className="text-amber-400">.</span>
           </a>
-          <nav aria-label="Navegación de esta página" className="scrollbar-hide flex min-w-0 max-w-[calc(100vw-7rem)] flex-1 flex-nowrap items-center gap-3 overflow-x-auto whitespace-nowrap font-montserrat text-[9px] uppercase tracking-[0.12em] sm:max-w-none sm:gap-6 sm:text-[10px] sm:tracking-[0.16em]">
+          <nav aria-label="Navegación de esta página" className="scrollbar-hide hidden min-w-0 max-w-[calc(100vw-7rem)] flex-1 flex-nowrap items-center gap-3 overflow-x-auto whitespace-nowrap font-montserrat text-[9px] uppercase tracking-[0.12em] sm:flex sm:max-w-none sm:gap-6 sm:text-[10px] sm:tracking-[0.16em]">
             <a href="#portada" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Inicio</a>
             <a href="#historia" className="shrink-0 px-1 py-2 text-amber-500 transition hover:text-amber-400">Editorial</a>
             <a href="#agenda" className="shrink-0 px-1 py-2 text-white/60 transition hover:text-amber-400">Agenda</a>
@@ -153,9 +154,9 @@ export default function EditorialPage() {
             Cuatro fechas del recorrido de DIEZ durante 2026. Las fotografías originales, los créditos y los detalles de producción se completarán con el material del equipo.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" data-archive-grid>
+        <div className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 [scrollbar-width:none] [-webkit-overflow-scrolling:touch] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4" data-archive-grid>
           {archiveItems.map((item) => (
-            <article key={item.edition} data-archive-card className="group [transform-style:preserve-3d]">
+            <article key={item.edition} data-archive-card className="group min-w-[82vw] snap-center [transform-style:preserve-3d] sm:min-w-0">
               <div className="relative aspect-[4/5] overflow-hidden border border-white/10 bg-[#242424]">
                 {item.image ? (
                   <Image
@@ -170,7 +171,7 @@ export default function EditorialPage() {
                 ) : (
                   <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
                     <span aria-hidden="true" className="text-3xl text-white/20">＋</span>
-                    <span className="font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/45">Foto pendiente de identificar</span>
+                    <span className="font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/45">Afiche original · sede modificada</span>
                   </div>
                 )}
                 <span className="absolute left-4 top-4 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">0{item.edition}</span>
@@ -208,12 +209,12 @@ export default function EditorialPage() {
             <h2 className="mt-4 font-bebas text-6xl leading-none sm:text-7xl">Hagamos que<br />suceda.</h2>
           </div>
           <div className="grid gap-4">
-            <a href="mailto:diezproducciones.arg@gmail.com?subject=Consulta%20editorial%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-500">
+            <a href="mailto:diez.producciones.arg@gmail.com?subject=Consulta%20editorial%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-500">
               <span className="font-montserrat text-[9px] uppercase tracking-[0.2em] text-amber-500">Audiencia · artistas · comunidad</span>
               <span className="mt-3 block font-bebas text-3xl">Proponer una historia o colaborar ↗</span>
               <span className="mt-2 block font-montserrat text-xs text-white/45">Contacto editorial y cultural</span>
             </a>
-            <a href="mailto:diezproducciones.arg@gmail.com?subject=Produccion%20y%20colaboraciones%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-500">
+            <a href="mailto:diez.producciones.arg@gmail.com?subject=Produccion%20y%20colaboraciones%20DIEZ" className="border border-white/20 p-6 transition hover:border-amber-500">
               <span className="font-montserrat text-[9px] uppercase tracking-[0.2em] text-amber-500">Marcas · espacios · productores</span>
               <span className="mt-3 block font-bebas text-3xl">Consultar por producción ↗</span>
               <span className="mt-2 block font-montserrat text-xs text-white/45">Proyectos, alianzas y experiencias</span>
@@ -221,6 +222,32 @@ export default function EditorialPage() {
           </div>
         </div>
       </section>
+
+      <nav
+        aria-label="Navegación rápida móvil"
+        className="fixed inset-x-3 bottom-3 z-50 grid grid-cols-5 gap-1 rounded-2xl border border-white/10 bg-[#171717]/90 p-2 shadow-[0_12px_50px_rgba(0,0,0,0.55)] backdrop-blur-2xl [padding-bottom:max(0.5rem,env(safe-area-inset-bottom))] sm:hidden"
+      >
+        <a href="#portada" className="flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-white/65 transition active:bg-white/10">
+          <Home size={17} strokeWidth={1.8} />
+          <span className="font-montserrat text-[8px] uppercase tracking-[0.08em]">Inicio</span>
+        </a>
+        <a href="#historia" className="flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-white/65 transition active:bg-white/10">
+          <BookOpen size={17} strokeWidth={1.8} />
+          <span className="font-montserrat text-[8px] uppercase tracking-[0.08em]">Historia</span>
+        </a>
+        <a href="#archivo" className="flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-amber-400 transition active:bg-white/10">
+          <Images size={17} strokeWidth={1.8} />
+          <span className="font-montserrat text-[8px] uppercase tracking-[0.08em]">Archivo</span>
+        </a>
+        <a href="#agenda" className="flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-white/65 transition active:bg-white/10">
+          <CalendarDays size={17} strokeWidth={1.8} />
+          <span className="font-montserrat text-[8px] uppercase tracking-[0.08em]">Agenda</span>
+        </a>
+        <a href="#contacto" className="flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl text-white/65 transition active:bg-white/10">
+          <Mail size={17} strokeWidth={1.8} />
+          <span className="font-montserrat text-[8px] uppercase tracking-[0.08em]">Contacto</span>
+        </a>
+      </nav>
 
       <footer className="border-t border-white/10 px-5 py-8 sm:px-8">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/35 sm:flex-row">

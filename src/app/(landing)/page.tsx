@@ -1,4 +1,6 @@
 import { HeroSection } from '@/components/landing/hero-section';
+import { EslavosFeature } from '@/components/landing/eslavos-feature';
+import { LaGreciaFeature } from '@/components/landing/la-grecia-feature';
 import { GaleriaSection } from '@/components/landing/galeria-section';
 import { SobreNosotrosSection } from '@/components/landing/sobre-nosotros-section';
 import { InfoEventoSection } from '@/components/landing/info-evento-section';
@@ -11,6 +13,8 @@ export default function LandingPage() {
     <main className="landing-page w-full overflow-clip bg-black">
       <LandingMotion />
       <HeroSection />
+      <EslavosFeature />
+      <LaGreciaFeature />
       <GaleriaSection />
       <SobreNosotrosSection />
       <InfoEventoSection />

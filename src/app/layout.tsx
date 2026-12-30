@@ -129,7 +129,7 @@ export default function RootLayout({
               "@type": "Organization",
               name: "DIEZ Producciones",
               url: "https://diezproducciones.ar",
-              email: "diezproducciones.arg@gmail.com",
+              email: "diez.producciones.arg@gmail.com",
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "Tucumán",

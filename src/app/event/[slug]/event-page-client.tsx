@@ -78,7 +78,7 @@ export function EventPageClient({ event }: EventPageClientProps) {
       {/* Event info */}
       <EventInfo
         event={event}
-        contactEmails={['diezproducciones.arg@gmail.com']}
+        contactEmails={['diez.producciones.arg@gmail.com']}
       />
 
       {/* Footer */}

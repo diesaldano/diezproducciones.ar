@@ -10,6 +10,7 @@
 | `public/images/editorial/autos-robados/publico-con-remera-01.jpeg` | Público con remera identificable de Autos Robados | Archivo de la fecha |
 | `public/images/editorial/autos-robados/afiche-16-octubre.jpeg` | Afiche Autos Robados, 16/10, Diva Rock | Ficha histórica; no se presenta como fotografía |
 | `public/images/editorial/eslavos/afiche-29-agosto.jpeg` | Afiche Eslavos, 29/08 | Ficha histórica; no se presenta como fotografía |
+| `public/images/editorial/por-identificar/IMG_1665.jpeg` | Afiche original de La Grecia, 04/09 | Home y archivo; el afiche conserva la sede inicial Oskar Bar, la fecha se realizó finalmente en La Gesta Cultural |
 
 ## Archivo visual general pendiente de etiquetado
 
@@ -17,9 +18,8 @@
 - `public/images/editorial/en-vivo/publico-01.jpeg`
 - `public/images/editorial/en-vivo/publico-02.jpeg`
 - `public/images/editorial/backstage/preparacion-de-escenario.jpeg`
-- `public/images/editorial/por-identificar/IMG_1665.jpeg`
 
-Estas tomas no se atribuyen todavía a La Grecia ni a una fecha específica. Se conservan para que el Founder complete el etiquetado y evitemos publicar una identificación incorrecta.
+Las tomas generales anteriores siguen pendientes de atribución; no se asignan a La Grecia sin confirmación.
 
 ## Material de referencia no publicado como fotografía
 
@@ -38,6 +38,6 @@ Las fotografías seleccionadas se sirven mediante `next/image`, con tamaños res
 
 ## Pendientes de etiquetado
 
-1. Identificar cuáles tomas corresponden a La Grecia y a cada una de sus fechas.
+1. Identificar las tomas generales que correspondan a La Grecia y a cada una de sus fechas.
 2. Confirmar la atribución de las fotos de escenario y público que quedaron en `en-vivo/`.
 3. Completar nombres de fotógrafos si se desea crédito nominal.
