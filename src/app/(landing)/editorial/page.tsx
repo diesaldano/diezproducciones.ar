@@ -46,9 +46,9 @@ const archiveItems = [
     title: 'La Grecia',
     edition: '03',
     date: '4 de septiembre de 2026',
-    venue: 'La Gesta Cultural · Tucumán',
-    image: '',
-    imageAlt: 'Fotografía pendiente de identificar para la fecha de La Grecia.',
+    venue: 'La Gesta Cultural · Tucumán (sede final)',
+    image: '/images/editorial/por-identificar/IMG_1665.jpeg',
+    imageAlt: 'Afiche original de La Grecia para el 4 de septiembre de 2026. La fecha se realizó finalmente en La Gesta Cultural, tras un cambio de sede.',
     source: 'https://www.setlist.fm/setlists/la-grecia-2beecc3a.html',
     sourceLabel: 'Registro público de la fecha',
   },
@@ -171,7 +171,7 @@ export default function EditorialPage() {
                 ) : (
                   <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[linear-gradient(135deg,#292929,#1b1b1b)] text-center">
                     <span aria-hidden="true" className="text-3xl text-white/20">＋</span>
-                    <span className="font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/45">Foto pendiente de identificar</span>
+                    <span className="font-montserrat text-[9px] uppercase tracking-[0.18em] text-white/45">Afiche original · sede modificada</span>
                   </div>
                 )}
                 <span className="absolute left-4 top-4 font-montserrat text-[9px] uppercase tracking-[0.2em] text-white/70">0{item.edition}</span>
