@@ -13,10 +13,10 @@ export function InfoEventoSection() {
         </p>
         <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row">
           <a
-            href="mailto:diezproducciones.arg@gmail.com"
+            href="mailto:diez.producciones.arg@gmail.com"
             className="inline-flex min-h-12 items-center justify-center border border-amber-500 px-6 py-3 font-montserrat text-sm font-semibold text-amber-400 transition-colors hover:bg-amber-500 hover:text-black"
           >
-            diezproducciones.arg@gmail.com
+            diez.producciones.arg@gmail.com
           </a>
           <a
             href="https://www.instagram.com/diezproducciones.ar/"
